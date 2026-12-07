@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#103f52">
+    <meta name="description" content="Katalog kantong plastik, mika makanan, paper bag, dan perlengkapan kemasan untuk usaha maupun rumah.">
+    <title>PlastikKita - Toko Plastik &amp; Kemasan</title>
+    <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/tambahan.css">
+</head>
+<body>
+<div class="mini-top">&#128717; <b>Kantong plastik, mika &amp; paper bag</b> - Kemasan praktis untuk usaha dan rumah</div>
+<header class="header">
+    <div class="shell navrow">
+        <a href="./" class="brand" data-action="home">
+            <span class="logo">&#128717;</span>
+            <span>Plastik<b>Kita</b></span>
+        </a>
+        <nav class="menu" aria-label="Navigasi utama">
+            <button data-action="home">Beranda</button>
+            <button data-action="browse">Katalog</button>
+            <button data-action="how">Cara Belanja</button>
+            <button data-action="track">Lacak Pesanan</button>
+        </nav>
+        <div class="nav-actions">
+            <button class="btn btn-outline btn-sm track-nav" data-action="track" title="Lacak pesanan">
+                &#128269; <span class="desktop-only">Lacak</span>
+            </button>
+            <button class="btn btn-outline btn-sm" data-action="admin" title="Admin PlastikKita">
+                &#9881;&#65039; <span class="desktop-only">Admin</span>
+            </button>
+            <button id="sellerBtn" class="btn btn-outline btn-sm" data-action="seller">
+                &#127978; <span class="desktop-only">Untuk Toko</span><span class="mobile-only">Toko</span>
+            </button>
+            <button class="btn btn-dark btn-sm" data-action="cart">
+                &#128722; <span class="desktop-only">Keranjang</span>
+                <span id="cartCount" class="badge-num">0</span>
+            </button>
+        </div>
+    </div>
+</header>
+<main class="shell" id="app">
+    <noscript><div class="empty">Aktifkan JavaScript di browser untuk memakai toko ini.</div></noscript>
+    <div class="empty">Memuat katalog kemasan...</div>
+</main>
+<footer class="foot">
+    <div class="shell">
+        <b>&#128717; PlastikKita - Toko Plastik &amp; Kemasan</b>
+        <small>Kantong plastik, mika, paper bag, dan perlengkapan kemasan.</small>
+    </div>
+</footer>
+<div class="overlay" id="overlay">
+    <div class="overlay-shell">
+        <div class="overlay-top">
+            <h2 id="modalTitle">Panel</h2>
+            <button class="x" data-action="close" aria-label="Tutup">&times;</button>
+        </div>
+        <div class="overlay-content" id="modalContent"></div>
+        <div class="overlay-foot" id="modalFoot" hidden></div>
+    </div>
+</div>
+<div class="toast" id="toast"></div>
+<script src="js/catalog.js"></script>
+<script src="js/app.js" defer></script>
+</body>
+</html>

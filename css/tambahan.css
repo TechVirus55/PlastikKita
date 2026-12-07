@@ -1,0 +1,18 @@
+/* PasarKita - gaya tambahan. Dimuat setelah style.css, aman diedit sendiri. */
+html { -webkit-text-size-adjust: 100%; }
+img { max-width: 100%; height: auto; }
+
+/* Layar HP kecil: sempitkan margin kiri-kanan */
+@media (max-width: 480px) {
+  .shell { width: calc(100% - 24px); }
+}
+
+/* Hormati pengguna yang mematikan animasi */
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* Saat dicetak: sembunyikan elemen navigasi dan panel */
+@media print {
+  .mini-top, .header, .foot, .overlay, .toast { display: none !important; }
+}
